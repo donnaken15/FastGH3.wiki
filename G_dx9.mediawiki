@@ -1,0 +1,13 @@
+=== Missing DirectX 9 ===
+
+"The program can't start because d3dx9_35.dll is missing from your computer."
+
+This could also appear for the DLLs:
+* MSVCP80.dll
+* MSVCR80.dll
+* d3d9.dll
+* XINPUT1_3.dll
+
+==== How to fix ====
+Install DirectX 9: [https://donnaken15.tk/fastgh3/redist.php?f=1 &lt;download&gt;]
+or install Visual C++ 2005 redistributable for MSVC*80.dll: [https://donnaken15.tk/fastgh3/redist.php?f=2 &lt;download&gt;]

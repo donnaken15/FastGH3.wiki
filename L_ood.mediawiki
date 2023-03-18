@@ -1,0 +1,5 @@
+=== Out of date issues (Launcher) ===
+
+==== Getting end time, index out of bounds of array ====
+Fixed December 27, 2022 | 5df85eb3e8a9e8d9f918c22e4bd9352a005b709e
+

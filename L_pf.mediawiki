@@ -1,0 +1,9 @@
+=== Failed to open FastGH3 Settings ===
+
+"settings.ini" Access denied
+
+==== How to fix ====
+Either of these can be done:
+* Gain permissions to the folder (typically "C:\Program Files (x86)\FastGH3") from it's folder under the Security tab.
+* Run as administrator.
+* Install in another location or download the portable ZIP and extract to a folder with full permissions.
