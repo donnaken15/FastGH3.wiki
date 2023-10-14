@@ -1,5 +1,10 @@
 === Out of date issues (Launcher) ===
 
-==== Getting end time, index out of bounds of array ====
-Fixed December 27, 2022 | 5df85eb3e8a9e8d9f918c22e4bd9352a005b709e
+==== DateTime ticks out of range / cached URL ====
+Fixed September 27, 2023 | [https://github.com/donnaken15/FastGH3/commit/156c5b9159feaf0c79593b0f8338e05ae2342d59 156c5b9]
 
+==== Singular guitar.mp3 stream not recognized as song.mp3 ====
+Fixed July 23, 2023 | [https://github.com/donnaken15/FastGH3/commit/8bbefa277be03ab9d325d76b713563e1532d613d 8bbefa2]
+
+==== Getting end time, index out of bounds of array ====
+Fixed December 27, 2022 | [https://github.com/donnaken15/FastGH3/commit/5df85eb3e8a9e8d9f918c22e4bd9352a005b709e 5df85eb]

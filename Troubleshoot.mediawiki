@@ -1,6 +1,8 @@
 Here, you can see if your issue already has a solution:
 * Game related: (Guitar Hero 3 itself)
+** [[G_kbm|Stuck on pause and/or can't press anything]]
 ** [[G_dx9|Missing DLL d3dx9_35.dll]]
+** [[G_ood|Out of date issues / issues from earlier versions]]
 * Launcher related: (The launcher is what converts your charts/the console that comes up when opening a chart)
 ** [[L_pf|Settings failed to open / settings.ini access denied]]
 ** [[L_ood|Out of date errors / errors from earlier versions]]
