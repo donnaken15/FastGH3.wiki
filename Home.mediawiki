@@ -4,6 +4,6 @@ Tutorials and troubleshooting will take place here.
 
 W0RK 1N PRO9RE55!11!!1@@@@11
 
-Pages:
-- [[Troubleshoot|Troubleshooting]]
-- [[Tweaks|About Tweaks]]
+=== Pages: ===
+* [[Troubleshoot|Troubleshooting]]
+* [[Tweaks|About Tweaks]]
