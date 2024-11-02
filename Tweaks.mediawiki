@@ -1,98 +1,73 @@
+__NOTOC__
 = Togglers =
-== Song caching ==
-'''Default: on (recommended)'''<br>
-Enabling this will save compiled songs for later play.<br>
-This is useful for not reconverting a chart over and over again.<br>
-Note that this will take up space depending on how long the charts are.
-
-== Verbose logging ==
-'''Default: off'''<br>
-Log specifics of what's happening during chart conversion.
-
-== Preserve log ==
-'''Default: off'''<br>
-Require a key press to exit out the launcher after chart conversion.
-
-== Disable Vsync ==
-'''Default: off'''<br>
-Play the game with an unlimited frame rate.
-
-== No startup message ==
-'''Default: off'''<br>
-Disables the welcome/about message before asking for a chart file to play.
-
-== Exit on song end ==
-'''Default: off'''<br>
-Exit the game once the song ends. DUUURHHHHH
-
-== Keyboard mode ==
-'''Default: off'''<br>
-Enables playing with the keyboard or manually choosing a controller.<br>
-Requires at least one button to be pressed on any controller to ensure<br>
-which one is allowed to play.
-
-== Debug menu ==
-'''Default: off (recommended to be on for FUN)'''<br>
-Enables debug menu with more options and functions.
-
-== No intro ==
-'''Default: off'''<br>
-Disables highway and HUD intro animation and instantly displays them.
-
-== No particles ==
-'''Default: off'''<br>
-Toggles particles. Modes: All, minimal (no spark and star particles),<br>
-and disabled (turn off all particles including flames and lightning).
-
-== No fail ==
-'''Default: off'''<br>
-Disables the Rock Meter.
-
-== Easy expert ==
-'''Default: off'''<br>
-Cheat from default GH3.
-
-== Precision mode ==
-'''Default: off'''<br>
-Cheat from default GH3.
-
-== Background video ==
-'''Default: off'''<br>
-Enables background videos. (requires Bink video files)
-
-== Hide hit gems ==
-'''Default: off'''<br>
-Makes notes disappear as soon as they're hit, like in every game besides 3 and Aerosmith.
-
-== Early sustain activation ==
-'''Default: off'''<br>
-If a long note is hit too early, the game waits until the note reaches the nowbar to start scoring.<br>
-This option can make it so sustain score is awarded immediately even when hitting a long note early.
+{|
+|-
+! Setting !! Default !! Description !! Recommended
+|-
+| Song caching || On ||
+Enabling this will save compiled songs for later play.
+This is useful for not reconverting a chart over and over again.
+Note that this will take up space depending on how long the charts are. || Ambiguous.
+This option was made as a way to avoid waiting for audio to be encoded, but encoding has gotten faster in recent updates.
+|-
+| Verbose logging || Off ||
+Log specifics of what's happening during chart conversion. || Ambiguous.
+Useful for finding where a specific error is. All verbose logging will always get written to launcher.txt.
+|-
+| Preserve log || Off || Require a key press to exit out the launcher after chart conversion. ||
+|-
+| Disable Vsync || Off || Play the game with an unlimited frame rate, if not capped by Max FPS option. ||
+|-
+| No startup message || Off || Disables the welcome/about message before asking for a chart file to play. ||
+|-
+| Exit on song end || Off || Exit the game once the song ends. DUUURHHHHH ||
+|-
+| Keyboard mode || Off ||
+Enables playing with the keyboard or manually choosing a controller.
+Requires at least one button to be pressed on any controller to ensure which one is allowed to play. || Yes: if you switch controller ports often. No: if this is the only controller-based game you play <sub>lol</sub>, or don't have a guitar and play keyboard only.
+|-
+| Debug menu || Off || Enables debug menu with more options and functions. || For fun, or further investigation of bugs.
+|-
+| No intro || Off || Disables highway and HUD intro animation and instantly displays them. ||
+|-
+| No particles || Off ||
+Toggles particles. Modes:
+* All: all particles displayed
+* Minimal: no note hit spark and star particles
+* Disabled: turn off all particles including flames and lightning ||
+|-
+| No fail || Off || Disables the Rock Meter. || [https://www.youtube.com/watch?v=SQCfzbtxpRE&t=14m34s No. <sub><sub>or yes with caveats</sub></sub>]
+|-
+| Easy expert || Off || Cheat from default GH3. ||
+|-
+| Precision mode || Off || Cheat from default GH3. ||
+|-
+| Background video || Off || Enables background videos. (requires Bink video files) ||
+|-
+| Hide hit gems || Off || Makes notes disappear as soon as they're hit, like in every game besides 3 and Aerosmith. ||
+|-
+| Early sustain activation || Off ||
+If a long note is hit too early, the game waits until the note reaches the nowbar to start scoring.
+This option can make it so sustain score is awarded immediately even when hitting a long note early. ||
+|}
 
 = Misc =
-== Max framerate ==
-'''Default: 0'''<br>
-Set max FPS, if not capped by Vsync.<br>
-If set to 0, the frame rate limit will not take effect.<br>
-Warning: Some frame rate values will make the game look<br>
-choppy depending on the refresh rate your monitor supports,<br>
-or depending on your GPU.
-
-== Audio quality ==
-'''Default: 128'''<br>
-Change the bitrate used for converting songs.
-This will only take effect for the next songs converted.
-If song caching is turned on, the cached songs will
-keep the bitrate setting they were converted with.
-Note: This will also result in larger compiled
-audio files, which effects your song cache as well.
-
-== Ready time (no intro) ==
-'''Default: 400'''<br>
-Set the amount of time before the song starts (in milliseconds)<br>
-when `No intro` is turned on.
-
-== Song Text Format ==
-'''Default: %a - %t'''<br>
-Change the format of currentsong.txt.<br>
-Can be useful for streaming.
+{|
+|-
+! Setting !! Default !! Description !! Recommended
+|-
+| Max framerate || 0 ||
+Set max FPS, if not capped by Vsync. If set to 0, the frame rate limit will not take effect.
+Warning: Some frame rate values will make the game look choppy depending on the refresh rate your monitor supports,
+or depending on your GPU. || Varies.
+|-
+| Audio quality || 128 ||
+Change the bitrate used for converting songs in kilobytes/sec. This will only take effect for the next songs converted.
+If song caching is turned on, the cached songs will keep the bitrate setting they were converted with.
+Note: This will also result in larger compiled audio files, which effects your song cache as well. ||
+Optimal setting where quality loss isn't noticeable while taking the least space.
+|-
+| Ready time (no intro) || 400 || Set the amount of time before the song starts (in milliseconds) when 'No intro' is turned on. ||
+|-
+| Song Text Format || <tt>%a - %t</tt> || Change the format of currentsong.txt. Can be useful for streaming. ||
+|}
